@@ -1,0 +1,1 @@
+Tenho 20 anos, me interesso por tecnologia, arte, política e esportes.
