@@ -1,0 +1,1 @@
+Aprendi sobre a história do git, diferença entre git e github/gitlab, fluxo de trabalho e versionamento de código.
